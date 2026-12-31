@@ -1,6 +1,6 @@
-<img align="right" width="340" src="./programando.gif" alt="Pixel art animada de uma pessoa programando no quarto à noite" />
-
 # Ícaro de Sousa Rodrigues
+
+<img align="right" width="340" src="https://github.com/user-attachments/assets/fe3529da-c7ce-4b91-9fd6-632de8217fcf" alt="Pixel art animada de uma pessoa programando no quarto à noite" />
 
 Desenvolvedor **Full Stack** e estudante de **Engenharia de Software**. Trabalho principalmente com **React, Next.js, TypeScript, Node.js, NestJS e PostgreSQL**.
 
@@ -11,7 +11,6 @@ Desenvolvedor **Full Stack** e estudante de **Engenharia de Software**. Trabalho
 [![E-mail](https://img.shields.io/badge/E--mail-111111?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:icarosa20rs@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/icrusousa)
 [![Portfólio](https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://portfolio-icru.vercel.app)
-
 <br clear="right" />
 
 ---
